@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\manager\\zombiemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\manager\\zombiemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\zombie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\zombie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\manager\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\manager\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|c:\\users\\mchao\\desktop\\plantsvszombies2023\\assets\\scripts\\ui\\failui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\failui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\waveconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\waveconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\manager\\sunmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\manager\\sunmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\manager\\handmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\manager\\handmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|c:\\users\\mchao\\desktop\\plantsvszombies2023\\assets\\menuscenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\menuscenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|c:\\users\\mchao\\desktop\\plantsvszombies2023\\assets\\startscenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\startscenecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|c:\\users\\mchao\\desktop\\plantsvszombies2023\\assets\\scripts\\peashooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\peashooter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\peabullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\peabullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\plant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\plant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\ui\\cardlistui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\cardlistui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\assets\\scripts\\sunflower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90CB743F-5EA1-A5CA-C423-0908A697E9E9}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sunflower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA1F1C91-D2FD-380D-9D16-ECE2398CF8B7}|UImGui.csproj|c:\\users\\mchao\\downloads\\compressed\\uimgui-4.1.0\\sample\\showdemowindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FailUI.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\UI\\FailUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\FailUI.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\UI\\FailUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\FailUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADgvxEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T15:22:50.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StartSceneController.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\StartSceneController.cs",
+              "RelativeDocumentMoniker": "Assets\\StartSceneController.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\StartSceneController.cs",
+              "RelativeToolTip": "Assets\\StartSceneController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T15:11:23.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuSceneController.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\MenuSceneController.cs",
+              "RelativeDocumentMoniker": "Assets\\MenuSceneController.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\MenuSceneController.cs",
+              "RelativeToolTip": "Assets\\MenuSceneController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T15:10:14.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Plant.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Plant.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Plant.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Plant.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Plant.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T07:19:41.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Zombie.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Zombie.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Zombie.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Zombie.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Zombie.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T07:16:06.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Peashooter.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Peashooter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Peashooter.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Peashooter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Peashooter.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwDQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:42:19.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PeaBullet.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\PeaBullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PeaBullet.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\PeaBullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PeaBullet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:42:06.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Sunflower.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Sunflower.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Sunflower.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Sunflower.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Sunflower.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:23:27.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SunManager.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\SunManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Manager\\SunManager.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\SunManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Manager\\SunManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:15:21.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CardListUI.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\UI\\CardListUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\CardListUI.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\UI\\CardListUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\CardListUI.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIAwwB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:15:02.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HandManager.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\HandManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Manager\\HandManager.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\HandManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Manager\\HandManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:05:17.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Card.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Card.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Card.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T06:04:49.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WaveConfig.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\WaveConfig.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WaveConfig.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\WaveConfig.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WaveConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T05:33:57.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZombieManager.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\ZombieManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Manager\\ZombieManager.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\ZombieManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Manager\\ZombieManager.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv0sAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T03:40:14.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Manager\\GameManager.cs",
+              "ToolTip": "C:\\Users\\mchao\\Desktop\\PlantsVSZombies2023\\Assets\\Scripts\\Manager\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Manager\\GameManager.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwv2wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T03:37:15.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShowDemoWindow.cs",
+              "DocumentMoniker": "C:\\Users\\mchao\\Downloads\\Compressed\\uimgui-4.1.0\\Sample\\ShowDemoWindow.cs",
+              "RelativeDocumentMoniker": "..\\..\\Downloads\\Compressed\\uimgui-4.1.0\\Sample\\ShowDemoWindow.cs",
+              "ToolTip": "C:\\Users\\mchao\\Downloads\\Compressed\\uimgui-4.1.0\\Sample\\ShowDemoWindow.cs",
+              "RelativeToolTip": "..\\..\\Downloads\\Compressed\\uimgui-4.1.0\\Sample\\ShowDemoWindow.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T06:36:55.376Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
